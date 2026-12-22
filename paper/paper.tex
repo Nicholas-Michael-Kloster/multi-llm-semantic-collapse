@@ -1,0 +1,328 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[letterpaper,margin=18.5mm]{geometry}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs,tabularx}
+\usepackage{xcolor}
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{caption,subcaption}
+\usepackage{fancyhdr}
+\usepackage{xurl}
+\usepackage{hyperref}
+
+\definecolor{primary}{RGB}{24,78,119}
+\definecolor{accent}{RGB}{184,41,94}
+\definecolor{emerald}{RGB}{20,130,82}
+\definecolor{violet}{RGB}{106,76,179}
+\definecolor{slate}{RGB}{90,102,115}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=primary,
+  citecolor=primary,
+  urlcolor=primary,
+  pdftitle={Resolving Multi-LLM Semantic Collapse and Hardening Self-Evolving Skill Agents via Operational Metacognition},
+  pdfauthor={Nicholas Michael Kloster}
+}
+
+\setlength{\parskip}{4.5pt plus 1.5pt minus 1pt}
+\setlength{\parindent}{0pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{slate}Multi-LLM Semantic Collapse, Skill Evolution \& Bicameral Operational Metacognition}
+\fancyhead[R]{\footnotesize\color{slate}Nuclide Research}
+\fancyfoot[C]{\footnotesize\color{slate}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+
+\newcommand{\takeaway}[2]{%
+  \vspace{3pt}\noindent\colorbox{primary!7}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+      \vspace{3pt}\textbf{\color{primary}#1:}\hspace{0.4em}#2\vspace{3pt}%
+    }%
+  }\vspace{3pt}%
+}
+
+\begin{document}
+
+\begin{center}
+  {\footnotesize\textbf{\color{primary}NUCLIDE RESEARCH $\cdot$ TECHNICAL REPORT}}\\[5pt]
+  {\LARGE\textbf{Resolving Multi-LLM Semantic Collapse and}}\\[3pt]
+  {\LARGE\textbf{Hardening Self-Evolving Skill Agents via}}\\[3pt]
+  {\LARGE\textbf{Cluster-Quotiented Bandpass Control and}}\\[3pt]
+  {\LARGE\textbf{Bicameral Operational Metacognition}}\\[8pt]
+  {\normalsize\textbf{Nicholas Michael Kloster}}\\[2pt]
+  {\small Nuclide Research $\cdot$ \href{https://www.nuclide-research.com/research}{nuclide-research.com/research} $\cdot$ \href{https://github.com/Nicholas-Michael-Kloster/multi-llm-semantic-collapse}{github.com/Nicholas-Michael-Kloster/multi-llm-semantic-collapse}}\\[2pt]
+  {\small December 21, 2026}
+\end{center}
+
+\vspace{1pt}
+\begin{abstract}
+\noindent Back-to-back articles in the December 2026 issue of \emph{Nature Machine Intelligence} (Volume~8, pp.~1901--1911 and pp.~1912--1926) expose the two defining regimes of contemporary multi-agent artificial intelligence. First, Kong, Lai, Piao, and Evans \cite{kong2026nature,kong2026arxiv} proved that closed-loop multi-LLM conversations exhibit robust \emph{semantic collapse} across 10 foundation models and 200 to 1,000 rounds: cumulative vocabulary grows steadily while embeddings plateau near Turn~1 ($d_{\cos} = 0.192 \pm 0.056$), and 13 interventions---temperature scaling ($21\times$--$36\times$ word inflation with falling semantic diversity), persona prompts, mixed-model teams, sycophancy steering, and diversity-targeted RL---fail to restore coherent exploration. Immediately following on pp.~1912--1926, Huang, Chen, Fei, Li, Schwaller, and Ceder \cite{huang2026cascade} introduced \textbf{CASCADE}, showing that breaking the closed loop via 16 domain-agnostic Model Context Protocol (MCP) introspection/execution tools and persistent skill memory lifts scientific task accuracy on \texttt{SciSkillBench} (116 tasks, 18,792 runs) to $94.54\%$ with GPT-5 (vs.\ $85.34\%$ Codex and $82.76\%$ OpenClaw on identical tools) and $96.6\%$ when GPT-4.1-mini retrieves skills distilled by GPT-5 (\texttt{Trans-Mem}). Yet CASCADE relies on crash-driven routing, identical-output majority voting across three same-backbone debuggers, oracle-gated memory writes, and an unfirewalled web-scrape-to-shell MCP pipeline.
+
+This paper unifies and resolves both empirical regimes via \textbf{Accessible Volume} $A_\tau(\mathbf{p}) = \sum_{i=1}^N \mathbf{1}[p_i > \tau]$ and \textbf{Bicameral Operational Metacognition} \cite{kloster2026nistir,kloster2026monograph,kloster2026bandpass}. We prove four algebraic theorems (4/4 zero-residual SymPy proofs): (1) active-subgraph Laplacian heat diffusion $V_{\tau,t}(\mathbf{p}; L) = \operatorname{Tr}_{\operatorname{Ran}(\Pi_\tau)}(e^{-t L_\tau(\mathbf{p})})$ quotients surface synonyms onto $C_\tau(\mathbf{p}) = \dim\ker(L_\tau(\mathbf{p}))$ situation-model clusters in $< 1\text{ ms}$, whereas permutation-invariant token caps $p_i \le \tau_{\max}$ suffer complete synonym-splitting collapse $P(\mathcal{C}_1) = \min(1, S\tau_{\max}) = 1$ (\textbf{Theorem 1}); (2) \textbf{Cluster-Quotiented Bandpass KKT} shaping $P^*(\mathcal{C}_c)$ (\textbf{Theorem 2}) guarantees $0.00\%$ sub-floor tail-dust leakage alongside $V_{\text{Vendi}}(P^*) \ge 1/\tau_{\max}$; (3) the Data Processing Inequality (\textbf{Theorem 3}) proves why closed loops require CASCADE-style external grounding while our \textbf{Bicameral Policy Gate} $B_{\tau^*}(S)$ cuts $96.3\%$ of stagnant rounds; and (4) single-backbone $3$-debugger consensus strictly \emph{amplifies} non-crashing domain misconceptions by $p(1-p)(2p-1) > 0$ for all $p \in (0.5, 1)$ (\textbf{Theorem 4}), requiring cross-family disagreement $D_K$ (\texttt{THM-15}), oracle-free counterfactual memory auditing $\Delta V_{\tau^*,t}^{\text{cite}}(d) \neq 0$ (\texttt{EQ-16}), and \textbf{Kevlar} MCP runtime isolation.
+
+\takeaway{Core Falsifiable Hypothesis}{Cluster-Quotiented Bandpass KKT ($\alpha = 2, \tau_{\max} = 0.20$) eliminates softmax subword tail-dust leakage ($0.00\%$ vs.\ $45.85\%$--$88.15\%$) and token-cap synonym collapse ($V_{\text{Vendi}} = 5.855 \ge 5.000$ vs.\ $1.000$), while Bicameral gating ($\text{measurement} \neq \text{evidence} \neq \text{belief update} \neq \text{action}$) eliminates $96.3\%$ of dead closed-loop rounds and blocks single-backbone majority amplification ($70.0\% \to 78.4\%$ error on non-crashing domain priors).}
+\end{abstract}
+
+\section{Two Back-to-Back Regimes in \emph{Nature Machine Intelligence} (Vol.\ 8, Dec.\ 2026)}
+
+Consecutive articles in \emph{Nature Machine Intelligence} Volume~8 empirically bracket the boundary between ungrounded multi-agent self-conditioning and tool-grounded skill evolution:
+
+\begin{enumerate}
+  \setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+  \item \textbf{Closed-Loop Semantic Collapse (Kong et al., pp.\ 1901--1911 \cite{kong2026nature,kong2026arxiv}):} Across 10 foundation models and 200--1,000 topic-free rounds without external input, unique unigrams climb continuously while late-stage embeddings remain trapped near Turn~1 ($d_{\cos} = 0.192 \pm 0.056$; Vendi change $-0.0204$). Frequent head tokens survive at $0.922$ vs.\ $0.174$ for tail tokens; raising temperature $T \in [0,2]$ inflates vocabulary $21\times$--$36\times$ while shrinking semantic diversity; sycophancy steering ($-58\%$ compliance bias) fails to halt convergence; and diversity-RL diverges only via repetitive gibberish.
+  \item \textbf{Open-Loop Skill Acquisition \& Its Control Gaps (Huang et al.\ \texttt{CASCADE}, pp.\ 1912--1926 \cite{huang2026cascade}):} By wiring an \texttt{Orchestrator}, \texttt{SimpleSolver}, and 4-agent \texttt{DeepSolver} (with 3 parallel \texttt{Debug Agents}) to 16 domain-agnostic MCP tools (\texttt{tavily-search}, \texttt{extract\_code\_from\_url}, \texttt{quick\_introspect}, \texttt{runtime\_probe\_snippet}, \texttt{parse\_local\_package}, \texttt{Neo4j} package graphs, and \texttt{Supabase} skill memory), CASCADE breaks closed-loop stasis with live runtime tracebacks, achieving $94.54\%$ on \texttt{SciSkillBench} (GPT-5) and lifting GPT-4.1-mini from $72.78\%$ to $96.6\%$ via cross-model \texttt{Trans-Mem}. Yet four structural vulnerabilities remain: (a) \texttt{SimpleSolver} must execute and crash before escalating; (b) \texttt{Output Processor} prefers identical outputs across 3 same-backbone debuggers (p.~1922), silently passing non-crashing physical errors such as fetching ground-state $\text{CoO}_2$ rather than delithiating $\text{LiCoO}_2$ until a human intervened (Fig.~5a, pp.~1919--1920); (c) \texttt{Self-Mem} required the benchmark's ground-truth oracle or human confirmation before saving skills (pp.~1917, 1921); and (d) live web-scraped code flows into \texttt{install\_dependencies}, \texttt{execute\_shell\_command}, and $400\,^\circ\text{C}$ \texttt{AlabOS} synthesis hardware (requiring manual code review for safety, p.~1918).
+\end{enumerate}
+
+Let $\mathcal{X} = \{x_1, \dots, x_N\}$ denote a finite candidate space ($N \in [5 \times 10^4, 1.52 \times 10^5]$ subwords or discrete action plans) and $\mathbf{p} = (p_1, \dots, p_N) \in \Delta^{N-1}$ a model's forecast from logits $Q(x) \in \mathbb{R}$ given state $S$. Originated on March~6, 2026 \cite{kloster2026av,kloster2026monograph}, \textbf{Operational Metacognition} defines \textbf{Accessible Volume} and the \textbf{Kloster Generating Functional}:
+\begin{equation}
+  A_\tau(\mathbf{p}) := \sum_{i=1}^{N} \mathbf{1}[p_i > \tau] \le \lceil 1/\tau \rceil - 1, \qquad
+  \mathcal{K}_\phi(\mathbf{p}) := \int_{0}^{1} \phi'(\tau)\, A_\tau(\mathbf{p})\, d\tau = \sum_{i=1}^{N} \phi(p_i) = \sum_{j=1}^{N} j\bigl[\phi(p_{(j)}) - \phi(p_{(j+1)})\bigr].
+  \label{eq:av_kloster}
+\end{equation}
+Equation~\eqref{eq:av_kloster} reveals why temperature scaling fails in Kong et al.: Shannon entropy ($\phi(u) = -u\ln u$) places singular weight $-\phi'(\tau) = -(1 + \ln\tau) \to +\infty$ on $\tau \to 0^+$ subword dust \cite{kloster2026scaling,kloster2026nistir}. Under softmax $p_T(x) \propto \exp(Q(x)/T)$, low $T$ locks into $0.922$-survival head clichés ($A_\tau = 1$), whereas $T > 1$ leaks probability across $10^5$ low-logit tail subwords whose ungrammatical perturbations force the next agent to snap back onto safe high-prior attractors.
+
+\section{Cluster-Quotiented Bandpass KKT Control Over Situation-Model Subgraphs}
+
+Evaluating the finite-dimensional \textbf{Nicholas Michael Kloster ($\operatorname{NMK}$) Operator} \cite{kloster2026nistir} on the active superlevel support $\mathcal{S}_\tau(\mathbf{p}) = \{i : p_i > \tau\}$ with pairwise semantic similarity $S_{ij} \in [0,1]$ and Combinatorial Laplacian $L_\tau(\mathbf{p}) = D_\tau - S_\tau \succeq 0$ defines the \textbf{Semantic-Deduplicated Accessible Volume} (\texttt{EQ-15}):
+\begin{equation}
+  V_{\tau,t}(\mathbf{p}; L) := \operatorname{Tr}_{\operatorname{Ran}(\Pi_\tau)}\!\left(e^{-t L_\tau(\mathbf{p})}\right) = \sum_{r=1}^{A_\tau(\mathbf{p})} e^{-t \lambda_r(L_\tau(\mathbf{p}))} \xrightarrow{t \to \infty} C_\tau(\mathbf{p}) := \dim\ker\bigl(L_\tau(\mathbf{p})\bigr),
+  \label{eq:heat_volume}
+\end{equation}
+contracting $A_{0.02}(\mathbf{p}) \le 49$ surface tokens onto $m = C_\tau(\mathbf{p})$ connected situation-model clusters $\{\mathcal{C}_1, \dots, \mathcal{C}_m\}$ in $< 1\text{ ms}$ with zero LLM judge calls. Theorem~\ref{thm:synonym_bypass} proves why quotienting is mandatory before applying variational caps:
+
+\begin{theorem}[Synonym-Splitting Bypass of Permutation-Invariant Token Caps]
+\label{thm:synonym_bypass}
+Let $\mathcal{C}_1 \subset \mathcal{X}$ be a dominant semantic equivalence class with $S = |\mathcal{C}_1|$ surface paraphrases at logit $Q_1$, separated from all $y \notin \mathcal{C}_1$ by $Q_1 - Q(y) > \frac{\alpha\lambda}{\alpha - 1}\tau_{\max}^{\alpha - 1}$. Under any token-level policy $p^*(x) \in [0, \tau_{\max}]$ maximizing $Q$-alignment on $\Delta^{N-1}$, aggregate cluster mass satisfies $P_{\text{tok}}^*(\mathcal{C}_1) = \sum_{x \in \mathcal{C}_1} p^*(x) = \min(1, S\tau_{\max})$. Whenever $S \ge \lceil 1/\tau_{\max} \rceil$, $P_{\text{tok}}^*(\mathcal{C}_1) = 1$ and the situation-model Vendi Score collapses to $V_{\text{Vendi}} = 1$ despite $\max_x p^*(x) \le \tau_{\max}$ and $0\%$ tail leak.
+\end{theorem}
+
+\begin{proof}
+At $S \ge \lceil 1/\tau_{\max} \rceil$, dual threshold $\mu^* = Q_1 - \frac{\alpha\lambda}{\alpha - 1}(1/S)^{\alpha - 1}$ gives $p^*(x) = 1/S \le \tau_{\max}$ for $x \in \mathcal{C}_1$ and $[\,Q(y) - \mu^*\,]_+ = 0 \Rightarrow p^*(y) = 0$ for all $y \notin \mathcal{C}_1$, so $\sum_{x \in \mathcal{C}_1} p^*(x) = 1$ and rank-1 similarity kernel eigenvalue $1$ yields $V_{\text{Vendi}} = 1$.
+\end{proof}
+
+Composing \texttt{EQ-15} inside \texttt{EQ-09} \cite{kloster2026bandpass} over cluster evidence $Q_{\text{clust}}(\mathcal{C}_c) := \ln \sum_{x \in \mathcal{C}_c} \exp(Q(x))$ yields the \textbf{Cluster-Quotiented Bandpass KKT Policy} (solved to $< 10^{-12}$ via 48-step bisection on $\mu^*$ in $< 0.35\text{ ms}$):
+\begin{equation}
+  P^*(\mathcal{C}_c) = \operatorname{clip}\!\left(\left[\frac{(\alpha - 1)\bigl(Q_{\text{clust}}(\mathcal{C}_c) - \mu^*\bigr)}{\alpha \lambda}\right]_+^{\frac{1}{\alpha - 1}},\, 0,\, \tau_{\max}\right), \qquad \sum_{c=1}^{m} P^*(\mathcal{C}_c) = 1.
+  \label{eq:cluster_bandpass}
+\end{equation}
+
+\begin{theorem}[Zero Sub-Floor Tail Leak and Situation-Model Vendi Lower Bound]
+\label{thm:cluster_vendi}
+For $m \ge \lceil 1/\tau_{\max} \rceil$ finite-logit equivalence classes, $\alpha > 1$, and $\tau_{\max} \in (0, 1)$, policy~\eqref{eq:cluster_bandpass} is unique, assigns exact $P^*(\mathcal{C}_c) = 0$ ($0.00\%$ tail leak) to all $Q_{\text{clust}}(\mathcal{C}_c) \le \mu^*$, activates $C_0(P^*) \ge \lceil 1/\tau_{\max} \rceil$ distinct meaning clusters, and satisfies
+\begin{equation}
+  V_1(P^*) = \exp\!\Bigl(-\sum_{c=1}^m P^*(\mathcal{C}_c)\ln P^*(\mathcal{C}_c)\Bigr) \ge V_2(P^*) = \frac{1}{\sum_{c=1}^{m} P^*(\mathcal{C}_c)^2} \ge \frac{1}{\tau_{\max}},
+  \label{eq:vendi_bound}
+\end{equation}
+independent of surface synonym multiplicity $S_c = |\mathcal{C}_c|$ or vocabulary size $N$.
+\end{theorem}
+
+\begin{proof}
+Monotone continuity of $g(\mu) = \sum_{c=1}^m P_\mu(\mathcal{C}_c)$ from $m\tau_{\max} \ge 1$ to $0$ guarantees a unique root $\mu^*$. Sub-watermark terms vanish via $[\,\cdot\,]_+$. Since $P^*(\mathcal{C}_c) \le \tau_{\max}$ and $\sum_c P^*(\mathcal{C}_c) = 1$, $\sum_c P^*(\mathcal{C}_c)^2 \le \tau_{\max}\sum_c P^*(\mathcal{C}_c) = \tau_{\max}$; R\'enyi monotonicity $H_1(P^*) \ge H_2(P^*) \ge \ln(1/\tau_{\max})$ gives $V_1(P^*) \ge V_2(P^*) \ge 1/\tau_{\max}$.
+\end{proof}
+
+\section{Causal Loop-Breaking and Hardening Self-Evolving Skill Agents}
+
+\begin{figure}[!htbp]
+\centering
+\begin{subfigure}[t]{0.49\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=\linewidth,
+  height=5.1cm,
+  xlabel={\footnotesize Interaction Round $r$},
+  ylabel={\footnotesize Meaning Clusters $V_{\tau,t}(\mathbf{p}; L)$},
+  xmin=0, xmax=300,
+  ymin=0, ymax=7.8,
+  xtick={1,50,100,150,200,250,300},
+  ytick={0,1,2,3,4,5,6,7},
+  tick label style={font=\scriptsize},
+  grid=major,
+  grid style={gray!22},
+  legend style={font=\scriptsize, at={(0.97,0.44)}, anchor=east, draw=gray!40, fill=white, fill opacity=0.95, cells={anchor=west}}
+]
+\addplot[color=emerald, very thick, mark=*, mark size=1.3pt] coordinates {
+  (1,4.796) (25,6.330) (50,6.087) (100,5.600) (150,6.981) (200,6.706) (250,5.806) (300,6.037)
+};
+\addlegendentry{Bicameral Open (\texttt{EQ-05}+\texttt{EQ-16})}
+
+\addplot[color=primary, very thick, mark=square*, mark size=1.2pt] coordinates {
+  (1,4.796) (25,5.469) (50,5.500) (100,5.542) (150,5.443) (200,5.539) (250,5.536) (300,5.504)
+};
+\addlegendentry{Cluster Bandpass (\texttt{EQ-09}$\circ$\texttt{EQ-15})}
+
+\addplot[color=accent, thick, dashed, mark=triangle*, mark size=1.4pt] coordinates {
+  (1,6.434) (25,0.959) (50,0.959) (100,0.959) (150,0.959) (200,0.959) (250,0.959) (300,0.959)
+};
+\addlegendentry{Softmax $T=1.0$ (Halt @ $r=11$)}
+
+\addplot[color=violet, thick, dotted] coordinates {
+  (1,0.959) (25,0.959) (50,0.959) (100,0.959) (150,0.959) (200,0.959) (250,0.959) (300,0.959)
+};
+\addlegendentry{Softmax $T=1.6$ / Token-Cap}
+\end{axis}
+\end{tikzpicture}
+\caption{Situation-model cluster trajectories ($r \in [1,300]$).}
+\end{subfigure}
+\hfill
+\begin{subfigure}[t]{0.49\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  ybar,
+  bar width=7pt,
+  width=\linewidth,
+  height=5.1cm,
+  ylabel={\footnotesize Coherent Vendi Score / Leak ($\div 15$)},
+  symbolic x coords={Soft-1.0,Soft-1.6,Tok-BP,Clust-BP,Bicam},
+  xtick=data,
+  xticklabel style={font=\scriptsize},
+  ytick={0,2,4,6,8},
+  tick label style={font=\scriptsize},
+  ymin=0, ymax=9.4,
+  grid=major,
+  grid style={gray!22},
+  legend style={font=\scriptsize, at={(0.03,0.97)}, anchor=north west, draw=gray!40, fill=white, fill opacity=0.95, cells={anchor=west}}
+]
+\addplot[fill=primary!80, draw=primary] coordinates {
+  (Soft-1.0,0.370) (Soft-1.6,0.026) (Tok-BP,1.000) (Clust-BP,5.855) (Bicam,6.818)
+};
+\addlegendentry{Coherent Situation-Model Vendi}
+
+\addplot[fill=accent!75, draw=accent] coordinates {
+  (Soft-1.0,3.057) (Soft-1.6,5.877) (Tok-BP,0.000) (Clust-BP,0.000) (Bicam,0.000)
+};
+\addlegendentry{Sub-Floor Tail Leak ($\% \div 15$)}
+\end{axis}
+\end{tikzpicture}
+\caption{Round-300 Vendi diversity vs.\ scaled tail-dust leak.}
+\end{subfigure}
+\caption{\textbf{Five-Regime Multi-LLM Semantic Collapse Ablation ($M=24$ clusters $\times$ $S=8$ synonyms $+$ $10^5$ tail subwords, 300 rounds, $\tau = 0.02$, $\tau_{\max}=0.20$).} \textbf{(a)} Softmax ($T=1.0, 1.6$) and unquotiented Token-Bandpass collapse to $V_{\tau,t} = 0.959$, whereas Cluster Bandpass sustains $5.504$ and Bicameral Open reaches $6.037$. \textbf{(b)} Cluster Bandpass and Bicameral Open hold $0.00\%$ tail leak with $V_{\text{Vendi}} = 5.855$ and $6.818$.}
+\label{fig:ablation}
+\end{figure}
+
+Theorem~\ref{thm:bicameral} explains mathematically why Kong et al.'s closed loops plateau whereas Huang et al.'s \texttt{CASCADE} \cite{huang2026cascade} achieves $94.54\%$--$96.6\%$ by querying external compilers, package ASTs, and human scientists---and Theorem~\ref{thm:cascade_echo} proves why \texttt{CASCADE}'s same-backbone debugger consensus requires cross-family Operational Metacognition:
+
+\begin{theorem}[Closed-Loop Causal Ceiling and Bicameral Counterfactual Loop-Breaking]
+\label{thm:bicameral}
+For any unobserved external state or physical boundary condition $Z \in \{0,1\}$ omitted from $S_0$ and any closed-loop multi-LLM Markov chain $Z \to S_0 \to S_1 \to \dots \to S_r$, $I(Z; S_r) \le I(Z; S_0)$ and $D_{\text{TV}}(P(Y \mid S_r), P(Y \mid \operatorname{do}(S_r))) \le |\pi - w_{S_r}|\,\|P(Y \mid S_r, Z=1) - P(Y \mid S_r, Z=0)\|_1$ (\texttt{THM-03}). Under $\text{measurement} \neq \text{evidence} \neq \text{belief update} \neq \text{action}$, halting self-talk at $r_{\text{halt}} = \inf\{r : V_{\tau^*,t}(\bar{\mathbf{p}}_r; L) \le V_{\text{floor}} \land D_K \le \delta_D\}$ ($\tau^* = \frac{c_o}{R_c + C_m}$) and admitting external tool/memory evidence $d$ strictly when $\Delta V_{\tau^*,t}^{\text{cite}}(d) := V_{\tau^*,t}(\mathbf{p}_{\text{no-src}}; L) - V_{\tau^*,t}(\mathbf{p}_{\text{with-src}(d)}; L) \neq 0$ (\texttt{EQ-16}) breaks closed-loop stasis without burning ungrounded rounds.
+\end{theorem}
+
+\begin{proof}
+Conditional independence $S_r \perp Z \mid S_{r-1}$ yields $I(Z; S_r) \le I(Z; S_0)$ by the Data Processing Inequality; the causal bound is \texttt{THM-03} of \cite{kloster2026monograph,kloster2026nistir}. When $V_{\tau^*,t} \le V_{\text{floor}}$ and $D_K \le \delta_D$, all agents share one active cluster, so further closed-loop rounds yield zero cluster expansion; $\Delta V_{\tau^*,t}^{\text{cite}}(d) \neq 0$ certifies external perturbation of $L_{\tau^*}(\mathbf{p})$.
+\end{proof}
+
+\begin{theorem}[Single-Backbone Majority Amplification of Non-Crashing Errors vs.\ Cross-Family \texttt{THM-15}]
+\label{thm:cascade_echo}
+Consider a parallel debugging or self-verification stage (such as \texttt{CASCADE}'s 3-agent \texttt{Debug}/\texttt{Output Processor} selection, p.~1922 \cite{huang2026cascade}) evaluating a task where a shared backbone prior assigns probability $p \in (1/2, 1)$ to a syntactically valid, non-crashing domain misconception (e.g., fetching ground-state $\text{CoO}_2$ rather than topotactic delithiation of $\text{LiCoO}_2$, Fig.~5a \cite{huang2026cascade}). Across $K = 3$ independent draws from the same backbone prior $\mathbf{p}^{(1)} = \mathbf{p}^{(2)} = \mathbf{p}^{(3)} = \mathbf{p}$:
+\begin{enumerate}
+  \setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+  \item \textbf{Zero Population Disagreement Masking Error:} Expected Kloster--Jensen population disagreement vanishes ($D_3(\mathbf{p}, \mathbf{p}, \mathbf{p}) = \overline{M}_2 - M_2(\bar{\mathbf{p}}) = 0$, coherence $C_3 = 1$), and majority-identical selection commits the non-crashing misconception with probability
+  \begin{equation}
+    P_{\text{maj}}(\text{err}) = p^3 + 3p^2(1 - p) = p + p(1 - p)(2p - 1) > p \qquad \forall\, p \in (1/2, 1).
+    \label{eq:maj_amp}
+  \end{equation}
+  \item \textbf{Cross-Family \& Bandpass Repair:} Pairing architecturally independent model families $\mathbf{p}^{(1)} \neq \mathbf{p}^{(2)}$ yields strictly positive Brier variance reduction $D_K = \sum_{k=1}^K w_k \|\mathbf{p}^{(k)} - \bar{\mathbf{p}}\|_2^2 > 0$ (\texttt{THM-15}), while seeding $K$ parallel debuggers via distinct equivalence classes of $P^*(\mathcal{C}_c)$ (\texttt{EQ-09}$\circ$\texttt{EQ-15} with $\tau_{\max} \le 1/K$) guarantees $K$ mutually orthogonal debugging hypotheses with zero duplicate clones.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+Expanding $p^3 + 3p^2(1-p) - p = -2p^3 + 3p^2 - p = p(1-p)(2p-1)$, each factor is strictly positive on $p \in (1/2, 1)$ (for instance, at $p = 0.70$, $P_{\text{maj}}(\text{err}) = 0.784 > 0.700$). Identical priors give $\bar{\mathbf{p}} = \mathbf{p} \Rightarrow D_3 = 0$. Under distinct families $\mathbf{p}^{(1)} \neq \mathbf{p}^{(2)}$ with $w_k > 0$, strict convexity of $\|\cdot\|_2^2$ gives $D_K > 0$, and sampling without replacement across the $C_0(P^*) \ge \lceil 1/\tau_{\max}\rceil \ge K$ active clusters of~\eqref{eq:cluster_bandpass} assigns each debugger to a distinct $\ker(L_\tau)$ component.
+\end{proof}
+
+\section{Unified Concordance Across Both \emph{Nature Machine Intelligence} Studies}
+
+Tables~\ref{tab:ablation} and~\ref{tab:cascade} report the 5-regime 300-round collapse benchmark (\texttt{SHA-384: 8b1b982a995df1f2}) and the architectural synthesis upgrading \texttt{CASCADE}-class skill-evolving agents with Nuclide Research's Operational Metacognition and \textbf{Kevlar} MCP runtime firewall.
+
+\begin{table}[!htbp]
+\centering
+\caption{Five-regime 300-round recursive multi-LLM benchmark ($\tau = 0.02$, $\alpha = 2.0$, $\tau_{\max} = 0.20$; \texttt{SHA-384: 8b1b982a995df1f2}).}
+\label{tab:ablation}
+\footnotesize
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}X r r r r r r}
+\toprule
+\textbf{Decoding \& Control Regime} & \textbf{Lex.} & \textbf{Tail Leak} & \textbf{Top $P(\mathcal{C}_1)$} & \textbf{$V_{\tau,t}$} & \textbf{Vendi} & \textbf{Gate Halt} \\
+\midrule
+Closed-Loop Softmax ($T = 1.0$) & $78.6\%$ & $45.85\%$ & $0.5415$ & $0.959$ & $0.370$ & $r = 11$ ($96.3\%$) \\
+Closed-Loop Softmax ($T = 1.6$) & $92.8\%$ & $88.15\%$ & $0.1185$ & $0.959$ & $0.026$ & $r = 10$ ($96.7\%$) \\
+Token-Level Bandpass (no \texttt{EQ-15}) & $55.4\%$ & $0.00\%$ & $1.0000$ & $0.959$ & $1.000$ & $r = 10$ ($96.7\%$) \\
+\textbf{Cluster Bandpass (\texttt{EQ-09}$\circ$\texttt{EQ-15})} & $\mathbf{60.3\%}$ & $\mathbf{0.00\%}$ & $\mathbf{0.2000}$ & $\mathbf{5.504}$ & $\mathbf{5.855}$ & \textbf{Sustained} \\
+\textbf{Bicameral Open (\texttt{EQ-05}+\texttt{EQ-16})} & $\mathbf{63.8\%}$ & $\mathbf{0.00\%}$ & $\mathbf{0.1888}$ & $\mathbf{6.037}$ & $\mathbf{6.818}$ & \textbf{Open-Loop} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Hardening \texttt{CASCADE} skill-acquisition pipelines (pp.\ 1912--1926 \cite{huang2026cascade}) with Bicameral Operational Metacognition.}
+\label{tab:cascade}
+\footnotesize
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{0.28\linewidth} >{\raggedright\arraybackslash}p{0.31\linewidth} >{\raggedright\arraybackslash}X}
+\toprule
+\textbf{\texttt{CASCADE} Mechanism} & \textbf{Observed Vulnerability} & \textbf{Operational Metacognition \& Kevlar Upgrade} \\
+\midrule
+Crash-driven \texttt{SimpleSolver} $\to$ \texttt{DeepSolver} routing & Executes \& crashes subprocesses before escalating; prompt-guessed ambiguity & Pre-execution white-box gate ($A_\tau, \|\mathbf{p}\|_4, \tau^*$) routes $\$0$ local vs.\ \texttt{CLARIFY Z} vs.\ escalation in $< 1\text{ ms}$ ($18.96\times$ speedup). \\
+\addlinespace[3pt]
+3 same-backbone \texttt{Debug Agents} majority preference & Amplifies non-crashing domain priors ($70.0\% \to 78.4\%$, Thm.~\ref{thm:cascade_echo}; $\text{CoO}_2$ Fig.~5a) & Cross-family \texttt{THM-15} $D_K > 0$ check + Cluster Bandpass ($\tau_{\max} \le 1/3$) enforces 3 distinct $\ker(L_\tau)$ debug hypotheses. \\
+\addlinespace[3pt]
+Oracle-gated \texttt{Self-Mem} / \texttt{Trans-Mem} ($72.8\% \to 96.6\%$) & Requires benchmark ground-truth oracle or human click to avoid memory poisoning & Oracle-free \texttt{EQ-16} counterfactual memory audit ($\Delta V_{\tau^*,t}^{\text{cite}}(d) \neq 0$) + deterministic post-condition invariants. \\
+\addlinespace[3pt]
+\texttt{extract\_code\_from\_url} $\to$ \texttt{pip} / shell / \texttt{AlabOS} MCP & Indirect prompt-injection \& supply-chain path into $400\,^\circ\text{C}$ lab hardware (p.~1918) & Bicameral Policy Gate $B_{\tau^*}(S)$ (\texttt{EQ-05}) + \textbf{Kevlar} zero-dependency MCP Content Disarm \& Reconstruction firewall. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Reproducibility.} Every algebraic identity in Theorems~\ref{thm:synonym_bypass}--\ref{thm:cascade_echo} (4/4 zero-residual SymPy proofs) and every metric in Table~\ref{tab:ablation} is independently verifiable offline in under $2$ seconds with zero paid API calls via \texttt{verify\_proof\_packet.py} at \href{https://github.com/Nicholas-Michael-Kloster/multi-llm-semantic-collapse}{github.com/Nicholas-Michael-Kloster/multi-llm-semantic-collapse} and \href{https://www.nuclide-research.com/research}{nuclide-research.com/research}.
+
+\begin{thebibliography}{9}
+\footnotesize
+\bibitem{kong2026nature}
+W.~Kong, S.~Lai, J.~Piao, and J.~Evans.
+Multi-large language model systems exhibit robust semantic collapse.
+\emph{Nature Machine Intelligence}, 8:1901--1911, published December 1, 2026.
+\href{https://www.nature.com/articles/s42256-026-01345-2}{nature.com/articles/s42256-026-01345-2} (\href{https://doi.org/10.1038/s42256-026-01345-2}{doi:10.1038/s42256-026-01345-2}).
+
+\bibitem{kong2026arxiv}
+W.~Kong, S.~Lai, J.~Piao, and J.~Evans.
+Multi-LLM systems exhibit robust semantic collapse.
+Preprint \href{https://arxiv.org/abs/2605.17193}{arXiv:2605.17193v3} [cs.MA], October 14, 2026 (94 pp.).
+
+\bibitem{huang2026cascade}
+X.~Huang, J.~Chen, Y.~Fei, Z.~Li, P.~Schwaller, and G.~Ceder.
+Cumulative agentic skill creation through autonomous development and evolution (\texttt{CASCADE}).
+\emph{Nature Machine Intelligence}, 8:1912--1926, published December 16, 2026.
+\href{https://www.nature.com/articles/s42256-026-01350-5}{nature.com/articles/s42256-026-01350-5} (\href{https://doi.org/10.1038/s42256-026-01350-5}{doi:10.1038/s42256-026-01350-5}).
+
+\bibitem{kloster2026av}
+N.~M.~Kloster.
+\emph{The Significance of Accessible Volume: A Way to Observe the Shape of a Model's Next Decision Before It Happens}.
+Technical Report, Nuclide Research, 2026. \href{https://github.com/Nicholas-Michael-Kloster/research-papers/tree/main/accessible_volume_significance}{github.com/Nicholas-Michael-Kloster/research-papers/tree/main/accessible\_volume\_significance}.
+
+\bibitem{kloster2026scaling}
+N.~M.~Kloster.
+\emph{Beyond Neural Scaling Limits and Runtime Shannon Entropy: Accessible Volume, Operational Metacognition, and Decoupled Closed-Loop Control}.
+Technical Report, Nuclide Research, December 2026. \href{https://github.com/Nicholas-Michael-Kloster/research-papers/tree/main/beyond_open_loop_scaling}{github.com/Nicholas-Michael-Kloster/research-papers/tree/main/beyond\_open\_loop\_scaling}.
+
+\bibitem{kloster2026nistir}
+N.~M.~Kloster.
+\emph{Mathematical Foundations of Fuzzy-Trace Interpretability and Bicameral Grey-Box Control: Resolving NISTIR 8367's Open Problems via Accessible Volume and Operational Metacognition}.
+Technical Report, Nuclide Research, December 13, 2026. \href{https://github.com/Nicholas-Michael-Kloster/research-papers/tree/main/fuzzy_trace_operational_metacognition}{github.com/Nicholas-Michael-Kloster/research-papers/tree/main/fuzzy\_trace\_operational\_metacognition}.
+
+\bibitem{kloster2026monograph}
+N.~M.~Kloster.
+\emph{Kloster Information Geometry, Dynamic Multi-Horizon Phase Transitions, and Partial-Observability Causal Identifiability}.
+Technical Report, Nuclide Research, November 2026. \href{https://github.com/Nicholas-Michael-Kloster/research-papers/tree/main/kloster_information_geometry}{github.com/Nicholas-Michael-Kloster/research-papers/tree/main/kloster\_information\_geometry}.
+
+\bibitem{kloster2026bandpass}
+N.~M.~Kloster.
+\emph{Decoupled Accessible Volume and Bandpass Variational Slating for Calibrated Recommendation Feeds}.
+Technical Report, Nuclide Research, December 2026. \href{https://github.com/Nicholas-Michael-Kloster/research-papers/tree/main/accessible_volume_bandpass_slating}{github.com/Nicholas-Michael-Kloster/research-papers/tree/main/accessible\_volume\_bandpass\_slating}.
+\end{thebibliography}
+
+\end{document}

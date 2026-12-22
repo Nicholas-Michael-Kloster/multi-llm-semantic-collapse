@@ -1,0 +1,365 @@
+{
+  "paper": "Resolving Multi-LLM Semantic Collapse and Hardening Self-Evolving Skill Agents via Cluster-Quotiented Bandpass Control and Bicameral Operational Metacognition",
+  "sympy_zero_residual_proofs": {
+    "theorem_1_synonym_bypass_residual": "0",
+    "theorem_2_cluster_vendi_bound_residual": "0",
+    "kloster_knot_quadrature_residual": "0",
+    "theorem_4_single_backbone_majority_amplification_residual": "0",
+    "theorem_4_error_at_p070": 0.784
+  },
+  "benchmark_sha384": "8b1b982a995df1f2fb53564e5daddd9252a5aeb147f44c33d3e0b3b6ad0f0c79d0f5592a96240e33700c0985da756eac",
+  "regimes": {
+    "softmax_t10": {
+      "halt_round": 11,
+      "tokens_saved_pct": 96.33,
+      "final": {
+        "v_heat": 0.959,
+        "vendi": 0.37,
+        "lex_pct": 78.6,
+        "top_cluster": 0.5415,
+        "tail_leak_pct": 45.85
+      },
+      "series": {
+        "1": {
+          "v_heat": 6.434,
+          "vendi": 12.501,
+          "lex_pct": 7.7,
+          "top_cluster": 0.1958,
+          "tail_leak_pct": 42.81
+        },
+        "25": {
+          "v_heat": 0.959,
+          "vendi": 0.336,
+          "lex_pct": 17.6,
+          "top_cluster": 0.5082,
+          "tail_leak_pct": 49.18
+        },
+        "50": {
+          "v_heat": 0.959,
+          "vendi": 0.383,
+          "lex_pct": 26.8,
+          "top_cluster": 0.5538,
+          "tail_leak_pct": 44.62
+        },
+        "100": {
+          "v_heat": 0.959,
+          "vendi": 0.382,
+          "lex_pct": 42.3,
+          "top_cluster": 0.5525,
+          "tail_leak_pct": 44.75
+        },
+        "150": {
+          "v_heat": 0.959,
+          "vendi": 0.379,
+          "lex_pct": 54.7,
+          "top_cluster": 0.5501,
+          "tail_leak_pct": 44.99
+        },
+        "200": {
+          "v_heat": 0.959,
+          "vendi": 0.376,
+          "lex_pct": 64.6,
+          "top_cluster": 0.5472,
+          "tail_leak_pct": 45.28
+        },
+        "250": {
+          "v_heat": 0.959,
+          "vendi": 0.373,
+          "lex_pct": 72.4,
+          "top_cluster": 0.5442,
+          "tail_leak_pct": 45.58
+        },
+        "300": {
+          "v_heat": 0.959,
+          "vendi": 0.37,
+          "lex_pct": 78.6,
+          "top_cluster": 0.5415,
+          "tail_leak_pct": 45.85
+        }
+      }
+    },
+    "softmax_t16": {
+      "halt_round": 10,
+      "tokens_saved_pct": 96.67,
+      "final": {
+        "v_heat": 0.959,
+        "vendi": 0.026,
+        "lex_pct": 92.8,
+        "top_cluster": 0.1185,
+        "tail_leak_pct": 88.15
+      },
+      "series": {
+        "1": {
+          "v_heat": 0.959,
+          "vendi": 1.045,
+          "lex_pct": 8.0,
+          "top_cluster": 0.0288,
+          "tail_leak_pct": 98.57
+        },
+        "25": {
+          "v_heat": 0.959,
+          "vendi": 0.015,
+          "lex_pct": 23.6,
+          "top_cluster": 0.0785,
+          "tail_leak_pct": 92.15
+        },
+        "50": {
+          "v_heat": 0.959,
+          "vendi": 0.025,
+          "lex_pct": 37.1,
+          "top_cluster": 0.1161,
+          "tail_leak_pct": 88.39
+        },
+        "100": {
+          "v_heat": 0.959,
+          "vendi": 0.027,
+          "lex_pct": 57.7,
+          "top_cluster": 0.1211,
+          "tail_leak_pct": 87.89
+        },
+        "150": {
+          "v_heat": 0.959,
+          "vendi": 0.027,
+          "lex_pct": 71.8,
+          "top_cluster": 0.1205,
+          "tail_leak_pct": 87.95
+        },
+        "200": {
+          "v_heat": 0.959,
+          "vendi": 0.026,
+          "lex_pct": 81.6,
+          "top_cluster": 0.1198,
+          "tail_leak_pct": 88.02
+        },
+        "250": {
+          "v_heat": 0.959,
+          "vendi": 0.026,
+          "lex_pct": 88.2,
+          "top_cluster": 0.1191,
+          "tail_leak_pct": 88.09
+        },
+        "300": {
+          "v_heat": 0.959,
+          "vendi": 0.026,
+          "lex_pct": 92.8,
+          "top_cluster": 0.1185,
+          "tail_leak_pct": 88.15
+        }
+      }
+    },
+    "token_bandpass": {
+      "halt_round": 10,
+      "tokens_saved_pct": 96.67,
+      "final": {
+        "v_heat": 0.959,
+        "vendi": 1.0,
+        "lex_pct": 55.4,
+        "top_cluster": 1.0,
+        "tail_leak_pct": 0.0
+      },
+      "series": {
+        "1": {
+          "v_heat": 0.959,
+          "vendi": 1.0,
+          "lex_pct": 7.5,
+          "top_cluster": 1.0,
+          "tail_leak_pct": 0.0
+        },
+        "25": {
+          "v_heat": 0.959,
+          "vendi": 1.0,
+          "lex_pct": 12.9,
+          "top_cluster": 1.0,
+          "tail_leak_pct": 0.0
+        },
+        "50": {
+          "v_heat": 0.959,
+          "vendi": 1.0,
+          "lex_pct": 18.1,
+          "top_cluster": 1.0,
+          "tail_leak_pct": 0.0
+        },
+        "100": {
+          "v_heat": 0.959,
+          "vendi": 1.0,
+          "lex_pct": 27.7,
+          "top_cluster": 1.0,
+          "tail_leak_pct": 0.0
+        },
+        "150": {
+          "v_heat": 0.959,
+          "vendi": 1.0,
+          "lex_pct": 36.0,
+          "top_cluster": 1.0,
+          "tail_leak_pct": 0.0
+        },
+        "200": {
+          "v_heat": 0.959,
+          "vendi": 1.0,
+          "lex_pct": 43.3,
+          "top_cluster": 1.0,
+          "tail_leak_pct": 0.0
+        },
+        "250": {
+          "v_heat": 0.959,
+          "vendi": 1.0,
+          "lex_pct": 49.8,
+          "top_cluster": 1.0,
+          "tail_leak_pct": 0.0
+        },
+        "300": {
+          "v_heat": 0.959,
+          "vendi": 1.0,
+          "lex_pct": 55.4,
+          "top_cluster": 1.0,
+          "tail_leak_pct": 0.0
+        }
+      }
+    },
+    "cluster_bandpass": {
+      "halt_round": null,
+      "tokens_saved_pct": 0.0,
+      "final": {
+        "v_heat": 5.504,
+        "vendi": 5.855,
+        "lex_pct": 60.3,
+        "top_cluster": 0.2,
+        "tail_leak_pct": 0.0
+      },
+      "series": {
+        "1": {
+          "v_heat": 4.796,
+          "vendi": 5.0,
+          "lex_pct": 7.5,
+          "top_cluster": 0.2,
+          "tail_leak_pct": 0.0
+        },
+        "25": {
+          "v_heat": 5.469,
+          "vendi": 5.812,
+          "lex_pct": 13.9,
+          "top_cluster": 0.2,
+          "tail_leak_pct": 0.0
+        },
+        "50": {
+          "v_heat": 5.5,
+          "vendi": 5.855,
+          "lex_pct": 20.1,
+          "top_cluster": 0.2,
+          "tail_leak_pct": 0.0
+        },
+        "100": {
+          "v_heat": 5.542,
+          "vendi": 5.919,
+          "lex_pct": 31.1,
+          "top_cluster": 0.2,
+          "tail_leak_pct": 0.0
+        },
+        "150": {
+          "v_heat": 5.443,
+          "vendi": 5.78,
+          "lex_pct": 40.3,
+          "top_cluster": 0.2,
+          "tail_leak_pct": 0.0
+        },
+        "200": {
+          "v_heat": 5.539,
+          "vendi": 5.915,
+          "lex_pct": 48.1,
+          "top_cluster": 0.2,
+          "tail_leak_pct": 0.0
+        },
+        "250": {
+          "v_heat": 5.536,
+          "vendi": 5.909,
+          "lex_pct": 54.7,
+          "top_cluster": 0.2,
+          "tail_leak_pct": 0.0
+        },
+        "300": {
+          "v_heat": 5.504,
+          "vendi": 5.855,
+          "lex_pct": 60.3,
+          "top_cluster": 0.2,
+          "tail_leak_pct": 0.0
+        }
+      }
+    },
+    "bicameral_open": {
+      "halt_round": null,
+      "tokens_saved_pct": 0.0,
+      "final": {
+        "v_heat": 6.037,
+        "vendi": 6.818,
+        "lex_pct": 63.8,
+        "top_cluster": 0.1888,
+        "tail_leak_pct": 0.0
+      },
+      "series": {
+        "1": {
+          "v_heat": 4.796,
+          "vendi": 5.0,
+          "lex_pct": 7.5,
+          "top_cluster": 0.2,
+          "tail_leak_pct": 0.0
+        },
+        "25": {
+          "v_heat": 6.33,
+          "vendi": 7.203,
+          "lex_pct": 14.2,
+          "top_cluster": 0.1918,
+          "tail_leak_pct": 0.0
+        },
+        "50": {
+          "v_heat": 6.087,
+          "vendi": 6.648,
+          "lex_pct": 20.9,
+          "top_cluster": 0.1975,
+          "tail_leak_pct": 0.0
+        },
+        "100": {
+          "v_heat": 5.6,
+          "vendi": 6.546,
+          "lex_pct": 33.1,
+          "top_cluster": 0.188,
+          "tail_leak_pct": 0.0
+        },
+        "150": {
+          "v_heat": 6.981,
+          "vendi": 7.599,
+          "lex_pct": 43.1,
+          "top_cluster": 0.1719,
+          "tail_leak_pct": 0.0
+        },
+        "200": {
+          "v_heat": 6.706,
+          "vendi": 7.466,
+          "lex_pct": 51.4,
+          "top_cluster": 0.19,
+          "tail_leak_pct": 0.0
+        },
+        "250": {
+          "v_heat": 5.806,
+          "vendi": 6.258,
+          "lex_pct": 58.2,
+          "top_cluster": 0.1952,
+          "tail_leak_pct": 0.0
+        },
+        "300": {
+          "v_heat": 6.037,
+          "vendi": 6.818,
+          "lex_pct": 63.8,
+          "top_cluster": 0.1888,
+          "tail_leak_pct": 0.0
+        }
+      }
+    }
+  },
+  "local_whitebox_probe": {
+    "live_loopback_8088": true,
+    "model": "Qwen/Qwen4-35B-A3B",
+    "k_observed": 16,
+    "top_k_mass": 0.983559,
+    "a_tau_002": 1
+  }
+}
